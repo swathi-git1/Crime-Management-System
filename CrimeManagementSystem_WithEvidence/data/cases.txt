@@ -1,0 +1,11 @@
+C101|Raju|Theft|Mumbai Central|15/01/2024|Stole jewelry from shop during daytime|Inspector Kumar|Central Station|Solved|CCTV footage identified culprit|20/01/2024
+C102|Shyam|Theft|Delhi NCR|22/02/2024|Bike theft from parking lot|Inspector Sharma|North Station|Solved|Informant network led to recovery|25/02/2024
+C103|Gopal|Theft|Pune|05/03/2024|Mobile phone snatching|Inspector Patel|East Station|Solved|Patrol team caught suspect|05/03/2024
+C104|Baburao|Robbery|Bangalore|12/01/2024|Bank robbery, took 5 lakhs|Inspector Singh|South Station|Solved|Forensic evidence matched|18/01/2024
+C105|Ghanshyam|Robbery|Chennai|28/02/2024|Jewelry store robbery|Inspector Kumar|Central Station|Solved|Mobile tower tracking|05/03/2024
+C106|David|Fraud|Kolkata|10/03/2024|Online shopping fraud|Inspector Verma|West Station|Solved|Bank records and IP tracking|15/03/2024
+C107|Peter|Fraud|Hyderabad|18/01/2024|Credit card fraud|Inspector Sharma|North Station|Solved|Undercover operation|25/01/2024
+C108|John|Cyber Crime|Ahmedabad|25/02/2024|Phishing attack on bank customers|Inspector Verma|West Station|Solved|Cyber cell collaboration|10/03/2024
+C109|Ahmed|Cyber Crime|Lucknow|05/03/2024|Social media hacking|Inspector Singh|South Station|Solved|Digital forensics|12/03/2024
+C110|Ravi|Murder|Patna|20/02/2024|Domestic dispute murder|Inspector Singh|South Station|Solved|Witness testimony|28/02/2024
+C1000|dev|Theft|Mumbai|12/2/2009|Chainsnatching |Inspector Kumar|Central Police Station|Open|Under Investigation|Not yet solved

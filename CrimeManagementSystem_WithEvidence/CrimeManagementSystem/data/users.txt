@@ -1,0 +1,7 @@
+admin|admin123|System Administrator|ADMIN|ADMIN001
+kumar|pass@123|Inspector Kumar|OFFICER|OFF100
+sharma|pass@123|Inspector Sharma|OFFICER|OFF101
+singh|pass@123|Inspector Singh|OFFICER|OFF102
+patel|pass@123|Inspector Patel|OFFICER|OFF103
+verma|pass@123|Inspector Verma|OFFICER|OFF104
+ft|yui|fr|OFFICER|OFF105
